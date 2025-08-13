@@ -91,6 +91,14 @@ const SkillsSection = () => {
           name: "Express", 
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" 
         },
+        { 
+          name: "Spring", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" 
+        },
+        { 
+          name: "Hibernate", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg" 
+        },
       ]
     },
     {
