@@ -46,10 +46,10 @@ const AboutSection = () => {
               <div className="relative rounded-2xl overflow-hidden glass-card p-2 hover-glow">
                 <img 
                   src="/lovable-uploads/Vishruth_Profile_Pic.jpeg"
-                  alt="Vishruth Pobbathi" 
+                  alt="Vishruth P" 
                   className="rounded-xl w-full aspect-[4/5] object-cover"
                 />
-                <div className="absolute bottom-2 left-2 right-2 glass-card p-2 rounded-lg">
+                <div className="absolute bottom-2 left-2 right-2 bg-[#1E293B] p-2 rounded-lg border border-[#475569] shadow-lg">
                   <p className="text-magenta font-medium">Vishruth P</p>
                   <p className="text-magenta text-sm font-medium">Associate Software Engineer</p>
                 </div>
