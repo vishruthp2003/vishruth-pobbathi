@@ -92,6 +92,14 @@ const SkillsSection = () => {
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" 
         },
         { 
+          name: "Spring Boot", 
+          icon: "https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/spring-boot/default.svg" 
+        },
+        { 
+          name: "Spring Security", 
+          icon: "https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/spring-security/default.svg" 
+        },
+        { 
           name: "Hibernate", 
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg" 
         },
