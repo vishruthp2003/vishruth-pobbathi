@@ -20,7 +20,7 @@ const Footer = () => {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-center mb-8">
           <div className="text-2xl font-bold mb-4 md:mb-0 bg-clip-text text-transparent bg-gradient-to-r from-magenta to-violet">
-            Vishruth<span className="text-golden">.</span>
+            Vishruth P<span className="text-golden">.</span>
           </div>
           
           <div className="flex space-x-4">
