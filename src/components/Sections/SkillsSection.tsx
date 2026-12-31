@@ -88,14 +88,6 @@ const SkillsSection = () => {
       title: "Backend Development",
       skills: [
         { 
-          name: "NodeJS", 
-          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" 
-        },
-        { 
-          name: "Express", 
-          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" 
-        },
-        { 
           name: "Spring", 
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" 
         },
@@ -123,6 +115,23 @@ const SkillsSection = () => {
         { 
           name: "MongoDB", 
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" 
+        },
+      ]
+    },
+    {
+      title: "Testing",
+      skills: [
+        { 
+          name: "Playwright", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" 
+        },
+        { 
+          name: "Android Studio", 
+          icon: "https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/android-studio/default.svg" 
+        },
+        { 
+          name: "Postman", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" 
         },
       ]
     },
