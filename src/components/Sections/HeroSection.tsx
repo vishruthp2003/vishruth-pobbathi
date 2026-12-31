@@ -34,7 +34,7 @@ const HeroSection = () => {
               Associate Software Engineer
             </h2>
             <p className="text-lg text-white/80 mb-2 max-w-2xl text-center">
-              Specialized in Web Development, Generative AI and building scalable cloud-based solutions using AWS.
+              Specialized in Web Development, Generative AI and Building Cloud-Based Solutions.
             </p>
             <br />
             <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center mb-2">
