@@ -34,6 +34,20 @@ const experience: Experience[] = [
       'Ensured cross-browser compatibility and implemented SEO best practices to enhance website visibility and performance.'
     ]
   },
+  {
+    id: 2,
+    position: 'Java Full Stack Trainee',
+    company: 'Kodnest Technologies',
+    type: "Full Time Apprenticeship",
+    mode: "On-site",
+    location: "Bangalore, Karnataka, India",
+    period: 'Feb 2025 - Oct 2025',
+    responsibilities: [
+      'Backend: Gained hands-on experience in Java, Spring, and Spring Boot for backend development.',
+      'Frontend: Built responsive and dynamic user interfaces using HTML, CSS, JavaScript, and modern frontend frameworks.',
+      'Database: Worked with databases including MongoDB and MySQL for efficient data storage, retrieval, and management.'
+    ]
+  },
 ];
 
 const ExperienceSection = () => {
