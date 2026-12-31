@@ -2,6 +2,11 @@ import { BadgeCheck } from "lucide-react";
 
 const certifications = [
   {
+    title: "AWS Cloud Practitioner Essentials",
+    issuer: "Amazon Web Services (AWS)",
+    description: "Specialized training in AWS Tools like AWS Lambda and AWS MSK",
+  },
+  {
     title: "Java Full Stack Development",
     issuer: "KodNest",
     description: "Certified in core java and java frameworks such as hibernate and springboot.",
@@ -15,6 +20,11 @@ const certifications = [
     title: "Frontend Development using HTML",
     issuer: "Great Learning",
     description: "Expertise in developing frontend using HTML.",
+  },
+  {
+    title: "0-100 Full Stack Web Development",
+    issuer: "100xDevs",
+    description: "Specialized training in MERN Stack Development",
   },
 ];
 
