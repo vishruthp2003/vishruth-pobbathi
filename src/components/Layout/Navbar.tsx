@@ -54,7 +54,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto px-4 md:px-8 flex justify-between items-center">
         <Link to="/" className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-magenta to-violet">
-          Vishruth Pobbathi<span className="text-golden">.</span>
+          Vishruth P<span className="text-golden">.</span>
         </Link>
         <div className="hidden md:flex space-x-8">
           {navLinks.map((link) => (
