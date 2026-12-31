@@ -65,7 +65,7 @@ const Footer = () => {
         <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center">
           <p className="text-white/60 text-sm mb-4 md:mb-0">
             <span className="text-golden text-base animate-pulse">&#10084;</span>
-            <span className="ml-1">Made with love by Vishruth Pobbathi &copy; {new Date().getFullYear()}</span>
+            <span className="ml-1">Made with love by Vishruth P &copy; {new Date().getFullYear()}</span>
           </p>
           <div className="flex">
             <button 
