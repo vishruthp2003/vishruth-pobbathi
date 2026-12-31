@@ -143,12 +143,12 @@ const SkillsSection = () => {
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" 
         },
         { 
-          name: "AWS", 
-          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aws/aws-original.svg" 
+          name: "AWS Lambda", 
+          icon: "https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/aws-aws-lambda/default.svg" 
         },
         { 
           name: "Apache Kafka", 
-          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kafka/kafka-original.svg" 
+          icon: "https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/apache-kafka/default.svg" 
         },
       ]
     },
