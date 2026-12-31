@@ -28,13 +28,13 @@ const HeroSection = () => {
               Hello, I&apos;m
             </p>
             <h1 className="text-4xl md:text-6xl font-bold mb-4 text-center">
-              Vishruth Pobbathi
+              Vishruth P
             </h1>
             <h2 className="text-2xl md:text-3xl font-semibold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-magenta to-violet text-center">
-              Information Science Engineer &amp; Full Stack Developer
+              Associate Software Engineer
             </h2>
             <p className="text-lg text-white/80 mb-2 max-w-2xl text-center">
-              Specialized in Web Development, Generative AI, and UI/UX Design.
+              Specialized in Web Development, Generative AI and building scalable cloud-based solutions using AWS.
             </p>
             <br />
             <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center mb-2">
