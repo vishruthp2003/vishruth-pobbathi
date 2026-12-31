@@ -49,9 +49,15 @@ const AboutSection = () => {
                   alt="Vishruth P" 
                   className="rounded-xl w-full aspect-[4/5] object-cover"
                 />
-                <div className="absolute bottom-2 left-2 right-2 bg-[#1E293B] p-2 rounded-lg border border-[#475569] shadow-lg">
-                  <p className="text-magenta font-medium">Vishruth P</p>
-                  <p className="text-magenta text-sm font-medium">Associate Software Engineer</p>
+                <div className="absolute bottom-2 left-2 right-2
+                bg-[#1E293B] p-3 rounded-lg
+                border border-[#475569] shadow-lg">
+                  <p className="text-[#F8FAFC] font-semibold">
+                    Vishruth P
+                  </p>
+                  <p className="text-[#C4B5FD] text-sm font-medium">
+                    Associate Software Engineer
+                  </p>
                 </div>
               </div>
             </div>
