@@ -23,7 +23,7 @@ const experience: Experience[] = [
   {
     id: 1,
     position: 'Frontend Developer Intern',
-    company: 'Sain Solutions Pvt Ltd',
+    company: 'Streamware Innovations',
     type: "Full Time Internship",
     mode: "Remote",
     location: "Bangalore, Karnataka, India",
@@ -46,6 +46,23 @@ const experience: Experience[] = [
       'Backend: Gained hands-on experience in Java, Spring, and Spring Boot for backend development.',
       'Frontend: Built responsive and dynamic user interfaces using HTML, CSS, JavaScript, and modern frontend frameworks.',
       'Database: Worked with databases including MongoDB and MySQL for efficient data storage, retrieval, and management.'
+    ]
+  },
+  {
+    id: 3,
+    position: 'Associate Software Engineer',
+    company: 'Acuver Consulting',
+    type: "Full Time",
+    mode: "On-site",
+    location: "Bangalore, Karnataka, India",
+    period: 'Nov 2025 - Present',
+    responsibilities: [
+      'Developed and maintained AWS Lambda functions for Order, Customer, and Organization data processing pipelines in a real-time CDC (Change Data Capture) architecture.',
+      'Built transformation and enrichment logic in Lambda to process streaming events from Amazon MSK (Kafka) and index data into OpenSearch.',
+      'Developed and enhanced Playwright automation scripts using Python for end-to-end UI testing and regression testing.',
+      'Automated business-critical test scenarios, reducing manual testing effort and improving release quality.',
+      'Performed API testing, debugging, defect analysis, and issue validation across distributed services.',
+      'Collaborated with developers in Agile environments using Jira, participating in sprint planning, testing, and release activities.'
     ]
   },
 ];
