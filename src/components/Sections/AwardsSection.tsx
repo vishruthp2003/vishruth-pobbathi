@@ -14,6 +14,12 @@ const awards = [
     description: "Secured Institution Rank 3 in solving Data Structures and Algorithms (DSA) problems on GeeksforGeeks.",
     link: "https://www.geeksforgeeks.org/user/vishruthpobbathi/",
   },
+  {
+    title: "500+ DSA Problems Solved",
+    competition: "Leetcode",
+    description: "Solved more than 500 Data Structures and Algorithms (DSA) problems on Leetcode.",
+    link: "https://leetcode.com/u/vishruth_p/",
+  },
 ];
 
 const AwardsSection = () => {
