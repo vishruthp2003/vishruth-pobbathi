@@ -50,7 +50,7 @@ const EducationSection = () => {
       location: "Bangalore, Karnataka, India",
       period: "2021 - 2025",
       description: "Specialized in Information Science & Engineering.",
-      score:"8.2 CGPA"
+      score:"8.4 CGPA"
     },
     {
       id: 2,
