@@ -50,8 +50,8 @@ const AboutSection = () => {
                   className="rounded-xl w-full aspect-[4/5] object-cover"
                 />
                 <div className="absolute bottom-2 left-2 right-2 glass-card p-2 rounded-lg">
-                  <p className="text-magenta font-medium">Vishruth Pobbathi</p>
-                  <p className="text-magenta text-sm font-medium">Information Science Engineer & Full Stack Developer</p>
+                  <p className="text-magenta font-medium">Vishruth P</p>
+                  <p className="text-magenta text-sm font-medium">Associate Software Engineer</p>
                 </div>
               </div>
             </div>
@@ -63,15 +63,18 @@ const AboutSection = () => {
             </h3>
             
             <p className="text-white/80 mb-6 text-lg leading-relaxed">
-            I'm a final-year Information Science Engineering student at SEACET. My expertise lies in Web Development, Generative AI, and UI/UX Design. I have interned at Sain Solutions, where I contributed to the development of "MJTutorials", an online tutoring platform. 
+              Hi, I’m Vishruth P, I recently started a new role as an Associate Software Engineer at Acuver Consulting, where I’m excited to grow and contribute to building impactful solutions.
             </p>
             
             <p className="text-white/80 mb-8 text-lg leading-relaxed">
-            I’m proud to have ranked Institution Rank 3 for solving DSA problems on GeeksforGeeks. Additionally, I built a project titled "Smart Drug Label Analyzer", which earned the Best Paper Award at the IEEE National Conference Pravartana.
-
+              A graduate in Information Science Engineering from SEACET. My expertise lies in Web Development, Generative AI, UI/UX Design and building scalable cloud-based solutions using AWS.
             </p>
+
             <p className="text-white/80 mb-8 text-lg leading-relaxed">
-            I also post web development content on Instagram (@skillsetcoder), where I’ve grown a community of over 24,000 followers. I’m always eager to collaborate with startups & explore opportunities that combine creativity & technical innovation.
+              I’m proud to have achieved Institution Rank 3 for solving DSA problems on GeeksforGeeks and built a prototype of “Smart Drug Label Analyzer”, which earned the Best Paper Award at the IEEE National Conference Pravartana.
+            </p>
+            
+            <p className="text-white/80 mb-8 text-lg leading-relaxed">I’m also passionate about sharing tech content on Instagram as @skillsetcoder, where I’ve built a community of over 24K followers.
             </p>
             <p className="text-white/80 mb-8 text-lg leading-relaxed">
             Let’s connect and create something extraordinary!
