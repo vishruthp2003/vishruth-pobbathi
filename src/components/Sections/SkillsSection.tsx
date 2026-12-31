@@ -117,6 +117,10 @@ const SkillsSection = () => {
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" 
         },
         { 
+          name: "PostgreSQL", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" 
+        },
+        { 
           name: "MongoDB", 
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" 
         },
