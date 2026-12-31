@@ -49,6 +49,10 @@ const SkillsSection = () => {
           name: "JavaScript", 
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" 
         },
+        { 
+          name: "Python", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" 
+        },
       ]
     },
     {
