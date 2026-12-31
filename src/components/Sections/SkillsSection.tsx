@@ -136,6 +136,23 @@ const SkillsSection = () => {
       ]
     },
     {
+      title: "Cloud & DevOps",
+      skills: [
+        { 
+          name: "Docker", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" 
+        },
+        { 
+          name: "AWS", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aws/aws-original.svg" 
+        },
+        { 
+          name: "Apache Kafka", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kafka/kafka-original.svg" 
+        },
+      ]
+    },
+    {
       title: "Version Control & Collaboration",
       skills: [
         { 
@@ -145,6 +162,10 @@ const SkillsSection = () => {
         { 
           name: "GitHub", 
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" 
+        },
+        { 
+          name: "Jira", 
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" 
         },
       ]
     },
