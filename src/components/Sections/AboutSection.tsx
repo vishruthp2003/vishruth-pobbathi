@@ -45,7 +45,7 @@ const AboutSection = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-magenta/30 to-violet/30 rounded-2xl blur-xl transform rotate-6"></div>
               <div className="relative rounded-2xl overflow-hidden glass-card p-2 hover-glow">
                 <img 
-                  src="/lovable-uploads/9946a3c8-a125-4af3-99d5-ae8fa29b1e4a.png"
+                  src="/lovable-uploads/Vishruth_Profile_Pic.jpeg"
                   alt="Vishruth Pobbathi" 
                   className="rounded-xl w-full aspect-[4/5] object-cover"
                 />
