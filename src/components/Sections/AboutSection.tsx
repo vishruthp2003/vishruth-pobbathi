@@ -71,7 +71,7 @@ const AboutSection = () => {
 
             </p>
             <p className="text-white/80 mb-8 text-lg leading-relaxed">
-            I also post web development content on Instagram (@skillsetcoder), where I’ve grown a community of over 18,000 followers. I’m always eager to collaborate with startups & explore opportunities that combine creativity & technical innovation.
+            I also post web development content on Instagram (@skillsetcoder), where I’ve grown a community of over 24,000 followers. I’m always eager to collaborate with startups & explore opportunities that combine creativity & technical innovation.
             </p>
             <p className="text-white/80 mb-8 text-lg leading-relaxed">
             Let’s connect and create something extraordinary!
